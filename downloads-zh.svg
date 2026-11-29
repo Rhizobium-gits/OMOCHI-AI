@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">每日下载量</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg・.zip・git clone 合计 · 每天自动更新</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">累计</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">672</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">683</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">其中经由 auralune.tech 0</text>
 <path d="M41.9,238.0V222.9Q41.9,219.9 44.9,219.9H58.8Q61.8,219.9 61.8,222.9V238.0Z" fill="#f2f2f2"/>
 <text x="51.9" y="212.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
@@ -50,8 +50,8 @@
 <path d="M678.6,238.0V226.2Q678.6,223.2 681.6,223.2H695.5Q698.5,223.2 698.5,226.2V238.0Z" fill="#f2f2f2"/>
 <text x="688.5" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
 <text x="688.5" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/27</text>
-<path d="M718.4,238.0V236.9Q718.4,233.9 721.4,233.9H735.3Q738.3,233.9 738.3,236.9V238.0Z" fill="#f2f2f2"/>
-<text x="728.3" y="226.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<path d="M718.4,238.0V227.8Q718.4,224.8 721.4,224.8H735.3Q738.3,224.8 738.3,227.8V238.0Z" fill="#f2f2f2"/>
+<text x="728.3" y="217.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
 <text x="768.1" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
 <text x="768.1" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/29</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
