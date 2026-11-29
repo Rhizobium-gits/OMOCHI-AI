@@ -1,0 +1,26 @@
+OMOCHI AI
+Copyright (c) 2026 Tsubasato
+
+OMOCHI AI は無料で使えます。2.0.5 から、ソースコードは公開していません。
+
+このソフトウェアは「現状のまま」提供され、明示・黙示を問わず、いかなる保証もありません。
+作者は、このソフトウェアの使用によって生じたいかなる請求・損害その他の責任も負いません。
+
+2.0.4 までの版は MIT License で公開しました。それらの版には、その版に付けた MIT License が
+そのまま適用されます。
+
+アプリの中で使っているライブラリ（marked・KaTeX・Mermaid・DOMPurify・highlight.js）のライセンスは
+licenses/ にあります（アプリの中では OMOCHI AI.app/Contents/Resources/chat/vendor/licenses）。
+
+----
+
+OMOCHI AI is free to use. From version 2.0.5, its source code is not public.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT
+SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OF THE SOFTWARE.
+
+Versions up to 2.0.4 were released under the MIT License, which still applies to those versions.
+
+The licenses of the libraries used inside the app (marked, KaTeX, Mermaid, DOMPurify, highlight.js)
+are in licenses/ (inside the app: OMOCHI AI.app/Contents/Resources/chat/vendor/licenses).
