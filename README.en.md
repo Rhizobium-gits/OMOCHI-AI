@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository is the earlier OMOCHI AI (a past model). The latest version can be installed from **[auralune.tech](https://auralune.tech/en/products/omochi/)**. In the latest version, the code is not public.
+
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="A round omochi (rice cake) on black that warms up, puffs up with wisps of steam and deflates again, with the OMOCHI AI wordmark">
 </p>
