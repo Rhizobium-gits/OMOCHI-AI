@@ -370,11 +370,11 @@ A `+r` after a formation means a reviewer is placed at the end to look at everyo
 
 ## PC control
 
-Only agents with **🖱 PC Control** turned on in the chat can control this Mac using OMOCHI AI's tools (off by default; Claude omochi only).
+Only agents with **🖱 PC Control** turned on in the chat can control this Mac using OMOCHI AI's tools (off by default; Claude and ChatGPT (Codex) omochi).
 
 - `screen_capture` (captures at 1 pixel = 1 point, so coordinates in the image are directly the click coordinates), `list_windows`, `ui_elements` (reads the positions of buttons and input fields through accessibility), `open_app`, `mouse_click`, `mouse_drag`, `scroll`, `type_text`, `press_keys`
 - Only one agent can control the Mac at a time. While it's in control (even when it's only reading the screen), the edges of the screen glow in that agent's color, and **Esc stops it** (you can also stop it from “PC control” in the menu bar)
-- These tools aren't pre-approved; every call goes through Claude Code's Auto Mode safety checks. Agents are instructed not to enter passwords, make payments, send messages, or post publicly unless the user explicitly asks. They aren't used for requests from teammates
+- For Claude omochi, these tools aren't pre-approved; every call goes through Claude Code's Auto Mode safety checks. ChatGPT (Codex) omochi have no such check, and PC control runs outside Codex's sandbox, so **for each instruction, before the first click, typing, key press or app launch, it asks beside the omochi: “Allow for this instruction” / “Don't allow”** (taking screenshots and reading windows or UI elements need no confirmation; once allowed, it doesn't ask again until that instruction ends). Agents are instructed not to enter passwords, make payments, send messages, or post publicly unless the user explicitly asks. They aren't used for requests from teammates
 - It needs the **Accessibility** and **Screen Recording** permissions. “Grant All” in the menu bar omochi › **🔐 Permissions (Full Access)** sets them up together. `open_app` can only open http / https URLs
 - macOS permissions apply to the whole app, so even for agents with the switch off, commands the agents run (such as `screencapture`) can act within those permissions. When you no longer use them, remove them with “Revoke All”
 - For Blender, if you've added the Blender MCP to Claude Code, agents can use it when your instruction says “Blender” ([External tools (MCP) only when named](#external-tools-mcp-only-when-named))
