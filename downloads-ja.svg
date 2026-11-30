@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">1 日ごとのダウンロード</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg・.zip・git clone の合計 · 毎日自動で更新</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">累計</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">695</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">696</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">うち auralune.tech 経由 0</text>
 <path d="M41.5,238.0V222.9Q41.5,219.9 44.5,219.9H57.4Q60.4,219.9 60.4,222.9V238.0Z" fill="#f2f2f2"/>
 <text x="50.9" y="212.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
@@ -49,12 +49,13 @@
 <text x="617.9" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/26</text>
 <path d="M646.2,238.0V226.2Q646.2,223.2 649.2,223.2H662.1Q665.1,223.2 665.1,226.2V238.0Z" fill="#f2f2f2"/>
 <text x="655.7" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
-<path d="M684.0,238.0V226.2Q684.0,223.2 687.0,223.2H699.9Q702.9,223.2 702.9,226.2V238.0Z" fill="#f2f2f2"/>
-<text x="693.5" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
+<path d="M684.0,238.0V227.0Q684.0,224.0 687.0,224.0H699.9Q702.9,224.0 702.9,227.0V238.0Z" fill="#f2f2f2"/>
+<text x="693.5" y="217.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">17</text>
 <text x="693.5" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/28</text>
-<path d="M721.8,238.0V232.8Q721.8,229.8 724.8,229.8H737.7Q740.7,229.8 740.7,232.8V238.0Z" fill="#f2f2f2"/>
-<text x="731.3" y="222.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">10</text>
-<text x="769.1" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<path d="M721.8,238.0V233.6Q721.8,230.6 724.8,230.6H737.7Q740.7,230.6 740.7,233.6V238.0Z" fill="#f2f2f2"/>
+<text x="731.3" y="223.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">9</text>
+<path d="M759.6,238.0V238.0Q759.6,235.5 762.1,235.5H776.1Q778.5,235.5 778.5,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="769.1" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
 <text x="769.1" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/30</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
 <text x="32" y="280" font-size="10.5" fill="#555555">更新 2026-11-30 UTC</text>
