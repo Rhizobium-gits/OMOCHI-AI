@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">每日下载量</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg・.zip・git clone 合计 · 每天自动更新</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">累计</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">723</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">735</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">其中经由 auralune.tech 0</text>
 <path d="M41.0,238.0V222.9Q41.0,219.9 44.0,219.9H56.0Q59.0,219.9 59.0,222.9V238.0Z" fill="#f2f2f2"/>
 <text x="50.0" y="212.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
@@ -45,8 +45,8 @@
 <path d="M545.0,238.0V182.5Q545.0,179.5 548.0,179.5H560.0Q563.0,179.5 563.0,182.5V238.0Z" fill="#f2f2f2"/>
 <text x="554.0" y="172.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">71</text>
 <text x="554.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/25</text>
-<path d="M581.0,238.0V213.0Q581.0,210.0 584.0,210.0H596.0Q599.0,210.0 599.0,213.0V238.0Z" fill="#f2f2f2"/>
-<text x="590.0" y="203.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">34</text>
+<path d="M581.0,238.0V213.8Q581.0,210.8 584.0,210.8H596.0Q599.0,210.8 599.0,213.8V238.0Z" fill="#f2f2f2"/>
+<text x="590.0" y="203.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">33</text>
 <path d="M617.0,238.0V226.2Q617.0,223.2 620.0,223.2H632.0Q635.0,223.2 635.0,226.2V238.0Z" fill="#f2f2f2"/>
 <text x="626.0" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
 <text x="626.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/27</text>
@@ -55,9 +55,10 @@
 <path d="M689.0,238.0V213.8Q689.0,210.8 692.0,210.8H704.0Q707.0,210.8 707.0,213.8V238.0Z" fill="#f2f2f2"/>
 <text x="698.0" y="203.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">33</text>
 <text x="698.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/29</text>
-<path d="M725.0,238.0V236.9Q725.0,233.9 728.0,233.9H740.0Q743.0,233.9 743.0,236.9V238.0Z" fill="#f2f2f2"/>
-<text x="734.0" y="226.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
-<text x="770.0" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<path d="M725.0,238.0V228.6Q725.0,225.6 728.0,225.6H740.0Q743.0,225.6 743.0,228.6V238.0Z" fill="#f2f2f2"/>
+<text x="734.0" y="218.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">15</text>
+<path d="M761.0,238.0V238.0Q761.0,235.5 763.5,235.5H776.5Q779.0,235.5 779.0,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="770.0" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
 <text x="770.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/1</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
 <text x="32" y="280" font-size="10.5" fill="#555555">更新于 2026-12-01 UTC</text>
