@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">Downloads per day</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg + .zip + git clone · updated daily</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">Total</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">753</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">756</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">via auralune.tech 0</text>
 <path d="M40.2,238.0V222.9Q40.2,219.9 43.2,219.9H53.7Q56.7,219.9 56.7,222.9V238.0Z" fill="#f2f2f2"/>
 <text x="48.4" y="212.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
@@ -45,8 +45,8 @@
 <path d="M500.4,238.0V182.5Q500.4,179.5 503.4,179.5H513.8Q516.8,179.5 516.8,182.5V238.0Z" fill="#f2f2f2"/>
 <text x="508.6" y="172.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">71</text>
 <text x="508.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/25</text>
-<path d="M533.3,238.0V213.8Q533.3,210.8 536.3,210.8H546.7Q549.7,210.8 549.7,213.8V238.0Z" fill="#f2f2f2"/>
-<text x="541.5" y="203.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">33</text>
+<path d="M533.3,238.0V213.0Q533.3,210.0 536.3,210.0H546.7Q549.7,210.0 549.7,213.0V238.0Z" fill="#f2f2f2"/>
+<text x="541.5" y="203.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">34</text>
 <path d="M566.1,238.0V226.2Q566.1,223.2 569.1,223.2H579.6Q582.6,223.2 582.6,226.2V238.0Z" fill="#f2f2f2"/>
 <text x="574.3" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
 <text x="574.3" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/27</text>
@@ -60,9 +60,10 @@
 <path d="M697.6,238.0V225.4Q697.6,222.4 700.6,222.4H711.0Q714.0,222.4 714.0,225.4V238.0Z" fill="#f2f2f2"/>
 <text x="705.8" y="215.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">19</text>
 <text x="705.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/1</text>
-<path d="M730.5,238.0V238.0Q730.5,236.4 732.1,236.4H745.3Q746.9,236.4 746.9,238.0V238.0Z" fill="#f2f2f2"/>
-<text x="738.7" y="229.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
-<text x="771.6" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<path d="M730.5,238.0V238.0Q730.5,235.5 732.9,235.5H744.4Q746.9,235.5 746.9,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="738.7" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M763.3,238.0V238.0Q763.3,237.2 764.2,237.2H779.0Q779.8,237.2 779.8,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="771.6" y="230.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
 <text x="771.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/3</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
 <text x="32" y="280" font-size="10.5" fill="#555555">Updated 2026-12-03 UTC</text>
