@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">每日下载量</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg・.zip・git clone 合计 · 每天自动更新</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">累计</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">801</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">804</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">其中经由 auralune.tech 0</text>
 <path d="M38.5,238.0V222.9Q38.5,219.9 41.5,219.9H48.6Q51.6,219.9 51.6,222.9V238.0Z" fill="#f2f2f2"/>
 <text x="45.0" y="212.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
@@ -75,10 +75,10 @@
 <path d="M716.3,238.0V238.0Q716.3,235.5 718.8,235.5H726.9Q729.3,235.5 729.3,238.0V238.0Z" fill="#f2f2f2"/>
 <text x="722.8" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
 <text x="722.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/7</text>
-<path d="M742.4,238.0V236.9Q742.4,233.9 745.4,233.9H752.4Q755.4,233.9 755.4,236.9V238.0Z" fill="#f2f2f2"/>
-<text x="748.9" y="226.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
-<path d="M768.4,238.0V238.0Q768.4,237.2 769.3,237.2H780.7Q781.5,237.2 781.5,238.0V238.0Z" fill="#f2f2f2"/>
-<text x="775.0" y="230.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<path d="M742.4,238.0V236.1Q742.4,233.1 745.4,233.1H752.4Q755.4,233.1 755.4,236.1V238.0Z" fill="#f2f2f2"/>
+<text x="748.9" y="226.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">6</text>
+<path d="M768.4,238.0V238.0Q768.4,235.5 770.9,235.5H779.0Q781.5,235.5 781.5,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="775.0" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
 <text x="775.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/9</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
 <text x="32" y="280" font-size="10.5" fill="#555555">更新于 2026-12-09 UTC</text>
