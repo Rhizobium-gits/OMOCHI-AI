@@ -7,80 +7,79 @@
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">累計</text>
 <text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">823</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">うち auralune.tech 経由 0</text>
-<path d="M38.3,238.0V143.0Q38.3,140.0 41.3,140.0H47.9Q50.9,140.0 50.9,143.0V238.0Z" fill="#f2f2f2"/>
-<text x="44.6" y="133.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">119</text>
-<path d="M63.5,238.0V197.4Q63.5,194.4 66.5,194.4H73.1Q76.1,194.4 76.1,197.4V238.0Z" fill="#f2f2f2"/>
-<text x="69.8" y="187.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">53</text>
-<text x="69.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/13</text>
-<path d="M88.7,238.0V186.6Q88.7,183.6 91.7,183.6H98.3Q101.3,183.6 101.3,186.6V238.0Z" fill="#f2f2f2"/>
-<text x="95.0" y="176.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">66</text>
-<path d="M113.9,238.0V222.9Q113.9,219.9 116.9,219.9H123.5Q126.5,219.9 126.5,222.9V238.0Z" fill="#f2f2f2"/>
-<text x="120.2" y="212.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
-<text x="120.2" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/15</text>
-<path d="M139.1,238.0V231.1Q139.1,228.1 142.1,228.1H148.7Q151.7,228.1 151.7,231.1V238.0Z" fill="#f2f2f2"/>
-<text x="145.4" y="221.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">12</text>
-<path d="M164.3,238.0V181.7Q164.3,178.7 167.3,178.7H173.9Q176.9,178.7 176.9,181.7V238.0Z" fill="#f2f2f2"/>
-<text x="170.6" y="171.7" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">72</text>
-<text x="170.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/17</text>
-<path d="M189.5,238.0V219.6Q189.5,216.6 192.5,216.6H199.1Q202.1,216.6 202.1,219.6V238.0Z" fill="#f2f2f2"/>
-<text x="195.8" y="209.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">26</text>
-<path d="M214.7,238.0V223.7Q214.7,220.7 217.7,220.7H224.3Q227.3,220.7 227.3,223.7V238.0Z" fill="#f2f2f2"/>
-<text x="221.0" y="213.7" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">21</text>
-<text x="221.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/19</text>
-<path d="M239.9,238.0V209.7Q239.9,206.7 242.9,206.7H249.5Q252.5,206.7 252.5,209.7V238.0Z" fill="#f2f2f2"/>
-<text x="246.2" y="199.7" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">38</text>
-<path d="M265.1,238.0V228.6Q265.1,225.6 268.1,225.6H274.7Q277.7,225.6 277.7,228.6V238.0Z" fill="#f2f2f2"/>
-<text x="271.4" y="218.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">15</text>
-<text x="271.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/21</text>
-<path d="M290.3,238.0V232.8Q290.3,229.8 293.3,229.8H299.9Q302.9,229.8 302.9,232.8V238.0Z" fill="#f2f2f2"/>
-<text x="296.6" y="222.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">10</text>
-<path d="M315.5,238.0V231.9Q315.5,228.9 318.5,228.9H325.1Q328.1,228.9 328.1,231.9V238.0Z" fill="#f2f2f2"/>
-<text x="321.8" y="221.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">11</text>
-<text x="321.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/23</text>
-<path d="M340.7,238.0V194.1Q340.7,191.1 343.7,191.1H350.3Q353.3,191.1 353.3,194.1V238.0Z" fill="#f2f2f2"/>
-<text x="347.0" y="184.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">57</text>
-<path d="M365.9,238.0V182.5Q365.9,179.5 368.9,179.5H375.5Q378.5,179.5 378.5,182.5V238.0Z" fill="#f2f2f2"/>
-<text x="372.2" y="172.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">71</text>
-<text x="372.2" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/25</text>
-<path d="M391.1,238.0V213.0Q391.1,210.0 394.1,210.0H400.7Q403.7,210.0 403.7,213.0V238.0Z" fill="#f2f2f2"/>
-<text x="397.4" y="203.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">34</text>
-<path d="M416.3,238.0V226.2Q416.3,223.2 419.3,223.2H425.9Q428.9,223.2 428.9,226.2V238.0Z" fill="#f2f2f2"/>
-<text x="422.6" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
-<text x="422.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/27</text>
-<path d="M441.5,238.0V226.2Q441.5,223.2 444.5,223.2H451.1Q454.1,223.2 454.1,226.2V238.0Z" fill="#f2f2f2"/>
-<text x="447.8" y="216.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
-<path d="M466.7,238.0V213.8Q466.7,210.8 469.7,210.8H476.3Q479.3,210.8 479.3,213.8V238.0Z" fill="#f2f2f2"/>
-<text x="473.0" y="203.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">33</text>
-<text x="473.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/29</text>
-<path d="M491.9,238.0V227.8Q491.9,224.8 494.9,224.8H501.5Q504.5,224.8 504.5,227.8V238.0Z" fill="#f2f2f2"/>
-<text x="498.2" y="217.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
-<path d="M517.1,238.0V225.4Q517.1,222.4 520.1,222.4H526.7Q529.7,222.4 529.7,225.4V238.0Z" fill="#f2f2f2"/>
-<text x="523.4" y="215.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">19</text>
-<text x="523.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/1</text>
-<path d="M542.3,238.0V238.0Q542.3,235.5 544.8,235.5H552.4Q554.9,235.5 554.9,238.0V238.0Z" fill="#f2f2f2"/>
-<text x="548.6" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
-<path d="M567.5,238.0V231.9Q567.5,228.9 570.5,228.9H577.1Q580.1,228.9 580.1,231.9V238.0Z" fill="#f2f2f2"/>
-<text x="573.8" y="221.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">11</text>
-<text x="573.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/3</text>
-<path d="M592.7,238.0V227.8Q592.7,224.8 595.7,224.8H602.3Q605.3,224.8 605.3,227.8V238.0Z" fill="#f2f2f2"/>
-<text x="599.0" y="217.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
-<path d="M617.9,238.0V238.0Q617.9,237.2 618.7,237.2H629.7Q630.5,237.2 630.5,238.0V238.0Z" fill="#f2f2f2"/>
-<text x="624.2" y="230.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
-<text x="624.2" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/5</text>
-<path d="M643.1,238.0V233.6Q643.1,230.6 646.1,230.6H652.7Q655.7,230.6 655.7,233.6V238.0Z" fill="#f2f2f2"/>
-<text x="649.4" y="223.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">9</text>
-<path d="M668.3,238.0V238.0Q668.3,235.5 670.8,235.5H678.4Q680.9,235.5 680.9,238.0V238.0Z" fill="#f2f2f2"/>
-<text x="674.6" y="228.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
-<text x="674.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/7</text>
-<path d="M693.5,238.0V232.8Q693.5,229.8 696.5,229.8H703.1Q706.1,229.8 706.1,232.8V238.0Z" fill="#f2f2f2"/>
-<text x="699.8" y="222.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">10</text>
-<path d="M718.7,238.0V227.0Q718.7,224.0 721.7,224.0H728.3Q731.3,224.0 731.3,227.0V238.0Z" fill="#f2f2f2"/>
-<text x="725.0" y="217.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">17</text>
-<text x="725.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/9</text>
+<path d="M38.3,238.0V168.9Q38.3,165.9 41.3,165.9H47.9Q50.9,165.9 50.9,168.9V238.0Z" fill="#f2f2f2"/>
+<text x="44.6" y="158.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">53</text>
+<path d="M63.5,238.0V151.2Q63.5,148.2 66.5,148.2H73.1Q76.1,148.2 76.1,151.2V238.0Z" fill="#f2f2f2"/>
+<text x="69.8" y="141.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">66</text>
+<text x="69.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/14</text>
+<path d="M88.7,238.0V211.1Q88.7,208.1 91.7,208.1H98.3Q101.3,208.1 101.3,211.1V238.0Z" fill="#f2f2f2"/>
+<text x="95.0" y="201.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">22</text>
+<path d="M113.9,238.0V224.7Q113.9,221.7 116.9,221.7H123.5Q126.5,221.7 126.5,224.7V238.0Z" fill="#f2f2f2"/>
+<text x="120.2" y="214.7" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">12</text>
+<text x="120.2" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/16</text>
+<path d="M139.1,238.0V143.0Q139.1,140.0 142.1,140.0H148.7Q151.7,140.0 151.7,143.0V238.0Z" fill="#f2f2f2"/>
+<text x="145.4" y="133.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">72</text>
+<path d="M164.3,238.0V205.6Q164.3,202.6 167.3,202.6H173.9Q176.9,202.6 176.9,205.6V238.0Z" fill="#f2f2f2"/>
+<text x="170.6" y="195.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">26</text>
+<text x="170.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/18</text>
+<path d="M189.5,238.0V212.4Q189.5,209.4 192.5,209.4H199.1Q202.1,209.4 202.1,212.4V238.0Z" fill="#f2f2f2"/>
+<text x="195.8" y="202.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">21</text>
+<path d="M214.7,238.0V189.3Q214.7,186.3 217.7,186.3H224.3Q227.3,186.3 227.3,189.3V238.0Z" fill="#f2f2f2"/>
+<text x="221.0" y="179.3" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">38</text>
+<text x="221.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/20</text>
+<path d="M239.9,238.0V220.6Q239.9,217.6 242.9,217.6H249.5Q252.5,217.6 252.5,220.6V238.0Z" fill="#f2f2f2"/>
+<text x="246.2" y="210.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">15</text>
+<path d="M265.1,238.0V227.4Q265.1,224.4 268.1,224.4H274.7Q277.7,224.4 277.7,227.4V238.0Z" fill="#f2f2f2"/>
+<text x="271.4" y="217.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">10</text>
+<text x="271.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/22</text>
+<path d="M290.3,238.0V226.0Q290.3,223.0 293.3,223.0H299.9Q302.9,223.0 302.9,226.0V238.0Z" fill="#f2f2f2"/>
+<text x="296.6" y="216.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">11</text>
+<path d="M315.5,238.0V163.4Q315.5,160.4 318.5,160.4H325.1Q328.1,160.4 328.1,163.4V238.0Z" fill="#f2f2f2"/>
+<text x="321.8" y="153.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">57</text>
+<text x="321.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/24</text>
+<path d="M340.7,238.0V144.4Q340.7,141.4 343.7,141.4H350.3Q353.3,141.4 353.3,144.4V238.0Z" fill="#f2f2f2"/>
+<text x="347.0" y="134.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">71</text>
+<path d="M365.9,238.0V194.7Q365.9,191.7 368.9,191.7H375.5Q378.5,191.7 378.5,194.7V238.0Z" fill="#f2f2f2"/>
+<text x="372.2" y="184.7" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">34</text>
+<text x="372.2" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/26</text>
+<path d="M391.1,238.0V216.5Q391.1,213.5 394.1,213.5H400.7Q403.7,213.5 403.7,216.5V238.0Z" fill="#f2f2f2"/>
+<text x="397.4" y="206.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
+<path d="M416.3,238.0V216.5Q416.3,213.5 419.3,213.5H425.9Q428.9,213.5 428.9,216.5V238.0Z" fill="#f2f2f2"/>
+<text x="422.6" y="206.5" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">18</text>
+<text x="422.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/28</text>
+<path d="M441.5,238.0V196.1Q441.5,193.1 444.5,193.1H451.1Q454.1,193.1 454.1,196.1V238.0Z" fill="#f2f2f2"/>
+<text x="447.8" y="186.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">33</text>
+<path d="M466.7,238.0V219.2Q466.7,216.2 469.7,216.2H476.3Q479.3,216.2 479.3,219.2V238.0Z" fill="#f2f2f2"/>
+<text x="473.0" y="209.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
+<text x="473.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">11/30</text>
+<path d="M491.9,238.0V215.1Q491.9,212.1 494.9,212.1H501.5Q504.5,212.1 504.5,215.1V238.0Z" fill="#f2f2f2"/>
+<text x="498.2" y="205.1" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">19</text>
+<path d="M517.1,238.0V236.9Q517.1,233.9 520.1,233.9H526.7Q529.7,233.9 529.7,236.9V238.0Z" fill="#f2f2f2"/>
+<text x="523.4" y="226.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<text x="523.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/2</text>
+<path d="M542.3,238.0V226.0Q542.3,223.0 545.3,223.0H551.9Q554.9,223.0 554.9,226.0V238.0Z" fill="#f2f2f2"/>
+<text x="548.6" y="216.0" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">11</text>
+<path d="M567.5,238.0V219.2Q567.5,216.2 570.5,216.2H577.1Q580.1,216.2 580.1,219.2V238.0Z" fill="#f2f2f2"/>
+<text x="573.8" y="209.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
+<text x="573.8" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/4</text>
+<path d="M592.7,238.0V238.0Q592.7,236.6 594.1,236.6H603.9Q605.3,236.6 605.3,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="599.0" y="229.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<path d="M617.9,238.0V228.8Q617.9,225.8 620.9,225.8H627.5Q630.5,225.8 630.5,228.8V238.0Z" fill="#f2f2f2"/>
+<text x="624.2" y="218.8" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">9</text>
+<text x="624.2" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/6</text>
+<path d="M643.1,238.0V236.9Q643.1,233.9 646.1,233.9H652.7Q655.7,233.9 655.7,236.9V238.0Z" fill="#f2f2f2"/>
+<text x="649.4" y="226.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<path d="M668.3,238.0V227.4Q668.3,224.4 671.3,224.4H677.9Q680.9,224.4 680.9,227.4V238.0Z" fill="#f2f2f2"/>
+<text x="674.6" y="217.4" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">10</text>
+<text x="674.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/8</text>
+<path d="M693.5,238.0V217.9Q693.5,214.9 696.5,214.9H703.1Q706.1,214.9 706.1,217.9V238.0Z" fill="#f2f2f2"/>
+<text x="699.8" y="207.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">17</text>
+<text x="725.0" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<text x="725.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/10</text>
 <text x="750.2" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
 <text x="775.4" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
-<text x="775.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/11</text>
+<text x="775.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/12</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
-<text x="32" y="280" font-size="10.5" fill="#555555">更新 2026-12-11 UTC</text>
+<text x="32" y="280" font-size="10.5" fill="#555555">更新 2026-12-12 UTC</text>
 <text x="32" y="298" font-size="10.5" fill="#555555">※ .dmg・.zip の日ごとの数は推定（GitHub は累計しか出さないので、時間に比例して分けた） · 直近の git clone は GitHub の集計待ち</text>
 </g></svg>
