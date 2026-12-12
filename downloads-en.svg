@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">Downloads per day</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg + .zip + git clone · updated daily</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">Total</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">823</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">826</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">via auralune.tech 0</text>
 <path d="M38.3,238.0V168.9Q38.3,165.9 41.3,165.9H47.9Q50.9,165.9 50.9,168.9V238.0Z" fill="#f2f2f2"/>
 <text x="44.6" y="158.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">53</text>
@@ -74,9 +74,11 @@
 <text x="674.6" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/8</text>
 <path d="M693.5,238.0V217.9Q693.5,214.9 696.5,214.9H703.1Q706.1,214.9 706.1,217.9V238.0Z" fill="#f2f2f2"/>
 <text x="699.8" y="207.9" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">17</text>
-<text x="725.0" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<path d="M718.7,238.0V238.0Q718.7,236.6 720.1,236.6H729.9Q731.3,236.6 731.3,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="725.0" y="229.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
 <text x="725.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/10</text>
-<text x="750.2" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<path d="M743.9,238.0V238.0Q743.9,235.3 746.6,235.3H753.8Q756.5,235.3 756.5,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="750.2" y="228.3" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
 <text x="775.4" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
 <text x="775.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/12</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
