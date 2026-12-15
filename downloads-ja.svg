@@ -5,7 +5,7 @@
 <text x="32" y="50" font-size="19" font-weight="600" fill="#ffffff" letter-spacing="-0.2">1 日ごとのダウンロード</text>
 <text x="32" y="74" font-size="12" fill="#8a8a8a">.dmg・.zip・git clone の合計 · 毎日自動で更新</text>
 <text x="788" y="32" font-size="11" fill="#8a8a8a" text-anchor="end" letter-spacing="0.6">累計</text>
-<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">844</text>
+<text x="788" y="74" font-size="40" font-weight="700" fill="#ffffff" text-anchor="end" letter-spacing="-1">847</text>
 <text x="788" y="96" font-size="12" fill="#e6c56b" text-anchor="end">うち auralune.tech 経由 0</text>
 <path d="M38.3,238.0V224.7Q38.3,221.7 41.3,221.7H47.9Q50.9,221.7 50.9,224.7V238.0Z" fill="#f2f2f2"/>
 <text x="44.6" y="214.7" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">12</text>
@@ -77,8 +77,10 @@
 <path d="M718.7,238.0V219.2Q718.7,216.2 721.7,216.2H728.3Q731.3,216.2 731.3,219.2V238.0Z" fill="#f2f2f2"/>
 <text x="725.0" y="209.2" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">16</text>
 <text x="725.0" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/13</text>
-<text x="750.2" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
-<text x="775.4" y="231.0" font-size="11" font-weight="600" fill="#555555" text-anchor="middle">0</text>
+<path d="M743.9,238.0V238.0Q743.9,235.3 746.6,235.3H753.8Q756.5,235.3 756.5,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="750.2" y="228.3" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
+<path d="M769.1,238.0V238.0Q769.1,236.6 770.5,236.6H780.3Q781.7,236.6 781.7,238.0V238.0Z" fill="#f2f2f2"/>
+<text x="775.4" y="229.6" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
 <text x="775.4" y="258" font-size="11" fill="#8a8a8a" text-anchor="middle">12/15</text>
 <line x1="32" y1="238.5" x2="788" y2="238.5" stroke="#2a2a2a" stroke-width="1"/>
 <text x="32" y="280" font-size="10.5" fill="#555555">更新 2026-12-15 UTC</text>
