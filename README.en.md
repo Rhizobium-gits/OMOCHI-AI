@@ -1,5 +1,5 @@
 > [!NOTE]
-> This repository is the earlier OMOCHI AI (a past model). The latest version can be installed from **[auralune.tech](https://auralune.tech/en/products/omochi/)**. In the latest version, the code is not public.
+> The latest Mac version can be installed from **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** in this repository or from **[auralune.tech](https://auralune.tech/en/products/omochi/)**. The source code is not public (this repository holds the app downloads and documentation).
 
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="A round omochi (rice cake) on black that warms up, puffs up with wisps of steam and deflates again, with the OMOCHI AI wordmark">

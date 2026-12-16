@@ -1,5 +1,5 @@
 > [!NOTE]
-> このリポジトリは、これまでの OMOCHI AI（過去のモデル）です。最新版は **[auralune.tech](https://auralune.tech/products/omochi/)** からインストールできます。最新版では、コードは非公開です。
+> 最新版の Mac 版は、このリポジトリの **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** と **[auralune.tech](https://auralune.tech/products/omochi/)** からインストールできます。コードは非公開です（このリポジトリにはアプリの配布と説明書を置いています）。
 
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="黒い背景で丸いおもちが温まってぷくっと膨らみ、湯気を立ててからしぼむ様子と OMOCHI AI のロゴ">

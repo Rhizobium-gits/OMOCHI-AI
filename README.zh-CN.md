@@ -1,5 +1,5 @@
 > [!NOTE]
-> 本仓库是此前的 OMOCHI AI（旧版本）。最新版可从 **[auralune.tech](https://auralune.tech/en/products/omochi/)** 安装。最新版的代码不公开。
+> 最新的 Mac 版可从本仓库的 **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** 或 **[auralune.tech](https://auralune.tech/en/products/omochi/)** 安装。源代码不公开（本仓库只发布应用和说明文档）。
 
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="黑色背景上，一块圆年糕受热后鼓起、冒出热气又瘪下去，旁边是 OMOCHI AI 标志">
