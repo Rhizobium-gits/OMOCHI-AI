@@ -30,7 +30,7 @@
   <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest/download/OmochiAI.dmg"><img src="docs/media/download.png" width="291" alt="Mac 版をダウンロード（.dmg）"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/releases/latest/download/OMOCHI-AI-Setup.cmd"><img src="docs/media/download.png" width="311" alt="Windows 版をダウンロード（OMOCHI-AI-Setup.cmd）"></a>
+  <a href="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/releases/latest/download/OMOCHI-AI-Setup.cmd"><img src="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/blob/main/docs/media/download-windows.png" width="311" alt="Windows 版をダウンロード（OMOCHI-AI-Setup.cmd）"></a>
 </p>
 
 <p align="center">
