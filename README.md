@@ -1,5 +1,5 @@
 > [!NOTE]
-> 最新版の Mac 版は、このリポジトリの **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** と **[auralune.tech](https://auralune.tech/products/omochi/)** からインストールできます。コードは非公開です（このリポジトリにはアプリの配布と説明書を置いています）。
+> 最新版の Mac・Windows版は、このリポジトリの **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** と **[auralune.tech](https://auralune.tech/products/omochi/)** からインストールできます。コードは非公開です（このリポジトリにはアプリの配布と説明書を置いています）。
 
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="黒い背景で丸いおもちが温まってぷくっと膨らみ、湯気を立ててからしぼむ様子と OMOCHI AI のロゴ">
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <b>いろいろな AI エージェントをデスクトップで一元管理し、エージェント同士をつないでチームとして動かせる macOS アプリです。</b><br>
+  <b>いろいろな AI エージェントをデスクトップで一元管理し、エージェント同士をつないでチームとして動かせるアプリです。</b><br>
   <sub><i>All your AI agents in one place on your Mac — and linked together to work as one team.<br>Press ⌘L, type, and watch it think, work and finish.</i></sub>
 </p>
 
@@ -54,7 +54,7 @@
 > [!NOTE]
 > 個人が作った非公式のアプリです。Anthropic・OpenAI・Google とは関係ありません。Claude・Claude Code は Anthropic の、ChatGPT・Codex は OpenAI の、Gemini は Google のものです。
 
-**クラゲからおもちへ**：OMOCHI AI は、Jellyfish AI という名前で、デスクトップをただようクラゲのエージェントとして始まりました。そこから、近づけるとつながり・離すと切れるチーム、AI をまたいだ分業、予約とつなぎ…と、エージェント同士が **くっついたり離れたり、のびたりまとまったり** する機能が中心になり、ただようクラゲより、のびて・ちぎれて・くっついて・ふくらむ **お餅** のほうが、このアプリでエージェントがしていることそのものになりました。1.3 でお餅に替え、2.0 で名前も **OMOCHI AI** にそろえて、お餅の性質をそのまま操作にしました（[お餅の性質で操る](#お餅の性質で操る)）。Jellyfish AI から上げるときは [Jellyfish AI から上げる](#jellyfish-ai-から上げる) を見てください。
+**クラゲからおもちへ**：OMOCHI AI は、Jellyfish AI という名前で、デスクトップをただようクラゲのエージェントとして始まりました。そこから、近づけるとつながり・離すと切れるチーム、AI をまたいだ分業、予約とつなぎ…と、エージェント同士が **くっついたり離れたり、のびたりまとまったり** する機能が中心になり、ただようクラゲより、のびて・ちぎれて・くっついて・ふくらむ **お餅** のほうが、このアプリでエージェントがしていることそのものになりました。1.3 でお餅に替え、2.0 で名前も **OMOCHI AI** にそろえて、お餅の性質をそのまま操作にしました（[お餅の性質で操る](#お餅の性質で操る)）。Jellyfish AI から上げるときは [Jellyfish AI から上げる](#jellyfish-ai-から上げる) を見てください。2.0.7でWindowsでも使えるようになりました。
 
 ## 主な機能
 
