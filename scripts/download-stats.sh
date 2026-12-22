@@ -8,10 +8,13 @@
 #   dmg    リリースの .dmg のダウンロード（README・リリースのページ・curl などで取って入れた）
 #   zip    リリースの OmochiAI-<版>.zip のダウンロード（アプリの「アップデートする」・ターミナルの update.sh・手での .zip）
 #   clone  git clone（GitHub が数えた、日ごとの clone した人数の合計。ボット・ミラーの clone も入る。このリポジトリの CI はソースを git でなくアーカイブで取るので入らない）
-#   SHA256SUMS.txt はアップデートのたびに取るので数えない
+#   windows  Windows 版（Rhizobium-gits/OMOCHI-AIforWindows のリリース）の OMOCHI-AI-Setup.cmd（インストーラー）と
+#            OMOCHI-AI-Portable.zip（ポータブル版）のダウンロード。OMOCHI-AI-App.zip はインストーラーが自分で取りに行くので
+#            数えない（足すと 1 回のインストールを 2 度数える）。Windows 版のリポジトリは README とリリースだけなので clone も数えない
+#   SHA256SUMS.txt はアップデートのたびに取るので数えない（Windows 版もインストーラーが取るので数えない）
 # clone 数は GitHub が直近 14 日の分しか残さないので、日ごとに stats.json に貯める（同じ日は大きいほうを取る）。
 # .dmg・.zip は GitHub が累計しか出さないので、その日（UTC）の累計と数えた時刻を daily に貯め、版ごとの数（公開した時刻つき）を
-# releases に置く。グラフ（download-chart.py）は、記録の間の増えた分と、記録を始める前の版ごとの数を、時間に比例して日に分ける（推定）。
+# releases に置く（Windows 版も同じく、累計を daily の windows に、版ごとの数を windows_releases に）。グラフ（download-chart.py）は、記録の間の増えた分と、記録を始める前の版ごとの数を、時間に比例して日に分ける（推定）。
 # daily が無い・時刻の無い stats.json からは、stats ブランチの過去のコミット（その時刻の累計）で埋める
 # clone 数を読むには、このリポジトリの Administration（読み取り）の権限が要る：
 #   ・この Mac から：gh にログインしているアカウント（push できる人）で読める
@@ -21,6 +24,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="${OMOCHI_REPO:-Rhizobium-gits/OMOCHI-AI}"
+WIN_REPO="${OMOCHI_WINDOWS_REPO:-Rhizobium-gits/OMOCHI-AIforWindows}"
 BRANCH="${OMOCHI_STATS_BRANCH:-stats}"
 DRY=0
 FORCE=0
@@ -61,7 +65,8 @@ if [[ -z "$DAILY" ]] || ! printf '%s' "$DAILY" | jq -e 'all(.[]; has("at"))' >/d
       printf '%s' "$S" | jq -e 'type == "object" and has("dmg")' >/dev/null 2>&1 || continue
       DAILY="$(jq -cn --argjson d "$DAILY" --argjson s "$S" --arg at "$at" '
         ($at[0:10]) as $day
-        | if ($d[$day].at // "") >= $at then $d else $d + {($day): {dmg: $s.dmg, zip: $s.zip, at: $at}} end')"
+        | if ($d[$day].at // "") >= $at then $d
+          else $d + {($day): ({dmg: $s.dmg, zip: $s.zip, at: $at} + (if $s.windows == null then {} else {windows: $s.windows} end))} end')"
     done < <(gh api "repos/$REPO/commits?sha=$BRANCH&path=stats.json&per_page=100" --paginate \
                --jq '.[] | [.sha, .commit.committer.date] | @tsv')
   fi
@@ -82,19 +87,28 @@ RELEASES="$(gh api "repos/$REPO/releases" --paginate --jq '.[] | select(.draft |
   dmg: ([.assets[] | select(.name | endswith(".dmg")) | .download_count] | add // 0),
   zip: ([.assets[] | select(.name | endswith(".zip")) | .download_count] | add // 0)}' | jq -s 'sort_by(.published)')"
 
-# auralune.tech のダウンロードのボタンが押された数（https://auralune.tech/dl/omochi を通った数）。
+# Windows 版の版ごとのダウンロード数（インストーラーとポータブル版）と公開した時刻（下書きは除く）。
+# 読めなければ null（windows は貯めてある数のまま。Mac 版の数え直しは止めない）
+WIN_RELEASES="$(gh api "repos/$WIN_REPO/releases" --paginate --jq '.[] | select(.draft | not) | {tag: .tag_name, published: .published_at,
+  windows: ([.assets[] | select(.name == "OMOCHI-AI-Setup.cmd" or .name == "OMOCHI-AI-Portable.zip") | .download_count] | add // 0)}' 2>/dev/null |
+  jq -s 'sort_by(.published)')" || WIN_RELEASES=null
+printf '%s' "$WIN_RELEASES" | jq -e 'type == "array"' >/dev/null 2>&1 || WIN_RELEASES=null
+[[ "$WIN_RELEASES" == null ]] && echo "Windows 版（${WIN_REPO}）のダウンロード数を読めませんでした。windows は貯めてある数のままにします" >&2
+
+# auralune.tech のダウンロードのボタンが押された数（https://auralune.tech/dl/omochi と /dl/omochi-windows を通った数）。
 # リリースのファイルへ送るので、上のダウンロード数の内訳（total には足さない）。シークレット AURALUNE_STATS_KEY で読む。
 # 読めないときは貯めてある数のまま
 SITE=null
 if [[ -n "${AURALUNE_STATS_KEY:-}" ]]; then
   # 鍵は URL に載せずヘッダーで送る（URL はサーバーや途中の記録に残ることがあるため）
   SITE="$(curl -fsS --max-time 30 -H "X-Stats-Key: $AURALUNE_STATS_KEY" "https://auralune.tech/api/dl-stats?format=json" |
-    jq --arg ids "${AURALUNE_SITE_IDS:-omochi}" '($ids | split(",")) as $w | [.products[] | select(.id as $i | $w | index($i)) | .total] | add // 0')" || SITE=null
+    jq --arg ids "${AURALUNE_SITE_IDS:-omochi,omochi-windows}" '($ids | split(",")) as $w | [.products[] | select(.id as $i | $w | index($i)) | .total] | add // 0')" || SITE=null
   [[ "$SITE" =~ ^[0-9]+$ ]] || { echo "auralune.tech の数を読めませんでした。貯めてある数のままにします" >&2; SITE=null; }
 fi
 
-NEW="$(jq -n --argjson site "$SITE" --argjson old "$OLD" --argjson t "$CLONES" --argjson releases "$RELEASES" --argjson daily "$DAILY" --arg today "$TODAY" --arg now "$NOW" '
+NEW="$(jq -n --argjson site "$SITE" --argjson old "$OLD" --argjson t "$CLONES" --argjson releases "$RELEASES" --argjson winrel "$WIN_RELEASES" --argjson daily "$DAILY" --arg today "$TODAY" --arg now "$NOW" '
   ($old.clones // {}) as $kept
+  | (if $winrel == null then ($old.windows_releases // []) else $winrel end) as $wrel
   | (reduce ((if $t == null then [] else ($t.clones // []) end)[] | select(.count > 0)) as $d ($kept;
       ($d.timestamp[0:10]) as $day
       | .[$day] = {count: ([.[$day].count // 0, $d.count] | max), uniques: ([.[$day].uniques // 0, $d.uniques] | max)}))
@@ -103,11 +117,13 @@ NEW="$(jq -n --argjson site "$SITE" --argjson old "$OLD" --argjson t "$CLONES" -
   | ([$releases[] | .dmg] | add // 0) as $dmg
   | ([$releases[] | .zip] | add // 0) as $zip
   | ([$clones[] | .uniques] | add // 0) as $clone
+  | (if $winrel == null then ($old.windows // 0) else ([$winrel[] | .windows] | add // 0) end) as $win
   # 今日の累計：数が変わったときだけ時刻を新しくする（変わらなければ、前に数えたときのまま）
-  | ($daily + {($today): (if ($daily[$today].dmg == $dmg and $daily[$today].zip == $zip) then $daily[$today]
-                         else {dmg: $dmg, zip: $zip, at: $now} end)}
+  | ($daily + {($today): (if ($daily[$today].dmg == $dmg and $daily[$today].zip == $zip and $daily[$today].windows == $win) then $daily[$today]
+                         else {dmg: $dmg, zip: $zip, windows: $win, at: $now} end)}
      | to_entries | sort_by(.key) | from_entries) as $days
-  | {total: ($dmg + $zip + $clone), dmg: $dmg, zip: $zip, clone: $clone, clones: $clones, daily: $days, releases: $releases, site: (if $site == null then ($old.site // 0) else $site end)}')"
+  | {total: ($dmg + $zip + $clone + $win), dmg: $dmg, zip: $zip, clone: $clone, windows: $win, clones: $clones, daily: $days,
+     releases: $releases, windows_releases: $wrel, site: (if $site == null then ($old.site // 0) else $site end)}')"
 
 if [[ $DRY == 1 ]]; then
   printf '%s\n' "$NEW" | jq .
@@ -116,7 +132,7 @@ fi
 
 # 数が変わっていなければ書かない（書くたびに stats ブランチにコミットが 1 つ増えるので）
 if [[ $FORCE == 0 && "$(printf '%s' "$OLD" | jq -S 'del(.updated)')" == "$(printf '%s' "$NEW" | jq -S .)" ]]; then
-  echo "変わっていません: $(printf '%s' "$NEW" | jq -c '{total, dmg, zip, clone}')"
+  echo "変わっていません: $(printf '%s' "$NEW" | jq -c '{total, dmg, zip, clone, windows}')"
   exit 0
 fi
 
@@ -148,8 +164,8 @@ TREE="$(jq -n --arg base "$BASE_TREE" \
     {path: "downloads-en.svg", mode: "100644", type: "blob", content: $en},
     {path: "downloads-zh.svg", mode: "100644", type: "blob", content: $zh}]}' |
   gh api -X POST "repos/$REPO/git/trees" --input - --jq .sha)"
-MSG="Download stats: $(printf '%s' "$NEW" | jq -r '"\(.total) (dmg \(.dmg), zip \(.zip), clone \(.clone))"')"
+MSG="Download stats: $(printf '%s' "$NEW" | jq -r '"\(.total) (dmg \(.dmg), zip \(.zip), clone \(.clone), windows \(.windows))"')"
 COMMIT="$(jq -n --arg msg "$MSG" --arg tree "$TREE" --arg parent "$HEAD_SHA" '{message: $msg, tree: $tree, parents: [$parent]}' |
   gh api -X POST "repos/$REPO/git/commits" --input - --jq .sha)"
 jq -n --arg sha "$COMMIT" '{sha: $sha}' | gh api -X PATCH "repos/$REPO/git/refs/heads/$BRANCH" --input - --silent
-echo "書きました: $(printf '%s' "$NEW" | jq -c '{total, dmg, zip, clone}')"
+echo "書きました: $(printf '%s' "$NEW" | jq -c '{total, dmg, zip, clone, windows}')"
