@@ -7,12 +7,14 @@
 - scripts/download-stats.sh が数え直すたびに作り、stats ブランチに stats.json と一緒に置く（README はそこを読む）
 - 黒と白だけの、1 日（UTC）に 1 本の白い棒。どの棒の上にもその日の数を書く（直近 30 日）
 - 1 日の数 = .dmg（新しく入れた）＋ .zip（アプリからのアップデート）＋ git clone（その日に clone した人数）
+  ＋ Windows 版（Rhizobium-gits/OMOCHI-AIforWindows のインストーラーとポータブル版）
   - git clone は GitHub が日ごとに数えた人数そのまま。GitHub は数日遅れて出すので、直近の日はあとで増える
-  - .dmg・.zip は GitHub が累計しか出さないので推定：
+  - .dmg・.zip・Windows 版は GitHub が累計しか出さないので推定：
     記録（stats.json の daily。その時刻の累計）の間に増えた分を、その間の時間に比例して日に分ける。
     記録を始める前の分は、版ごとの数（releases）を、その版が最新だった間（公開から次の版の公開まで。
-    README の .dmg とアプリのアップデートは、いつも最新の版を取る）の時間に比例して日に分ける
-- 右上は累計だけ（.dmg・.zip・git clone の合計。README のバッジと同じ数）
+    README の .dmg とアプリのアップデートは、いつも最新の版を取る）の時間に比例して日に分ける。
+    Windows 版は版ごとの数を windows_releases に、累計を daily の windows に置く（記録を始めたのは .dmg・.zip より後）
+- 右上は累計だけ（.dmg・.zip・git clone・Windows 版の合計。README のバッジと同じ数）
 - 標準ライブラリだけで書く（GitHub Actions でもそのまま動く）
 """
 import datetime as dt
@@ -43,31 +45,31 @@ FONT = ("-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Hirag
 TEXTS = {
     "ja": {
         "title": "1 日ごとのダウンロード",
-        "sub": ".dmg・.zip・git clone の合計 · 毎日自動で更新",
+        "sub": "Mac（.dmg・.zip・git clone）と Windows の合計 · 毎日自動で更新",
         "total": "累計",
         "site": "うち auralune.tech 経由 {n}",
         "note1": "更新 {date} UTC",
-        "note2": "※ .dmg・.zip の日ごとの数は推定（GitHub は累計しか出さないので、時間に比例して分けた）",
+        "note2": "※ .dmg・.zip・Windows の日ごとの数は推定（GitHub は累計しか出さないので、時間に比例して分けた）",
         "pending": "直近の git clone は GitHub の集計待ち",
         "empty": "まだ日ごとの記録がありません",
     },
     "en": {
         "title": "Downloads per day",
-        "sub": ".dmg + .zip + git clone · updated daily",
+        "sub": "Mac (.dmg + .zip + git clone) and Windows · updated daily",
         "total": "Total",
         "site": "via auralune.tech {n}",
         "note1": "Updated {date} UTC",
-        "note2": "* Daily .dmg/.zip are estimates (GitHub gives only totals; split in proportion to time)",
+        "note2": "* Daily .dmg/.zip/Windows are estimates (GitHub gives only totals; split in proportion to time)",
         "pending": "recent clones not counted yet",
         "empty": "No daily records yet",
     },
     "zh": {
         "title": "每日下载量",
-        "sub": ".dmg・.zip・git clone 合计 · 每天自动更新",
+        "sub": "Mac（.dmg・.zip・git clone）与 Windows 合计 · 每天自动更新",
         "total": "累计",
         "site": "其中经由 auralune.tech {n}",
         "note1": "更新于 {date} UTC",
-        "note2": "※ .dmg・.zip 的每日数量为估算（GitHub 只提供累计，按时间比例分配）",
+        "note2": "※ .dmg・.zip・Windows 的每日数量为估算（GitHub 只提供累计，按时间比例分配）",
         "pending": "最近的 git clone 仍在等待 GitHub 统计",
         "empty": "还没有按日的记录",
     },
@@ -104,11 +106,12 @@ def rounded(acc):
     return base
 
 
-def estimate(stats, kind):
-    """kind（dmg / zip）の日ごとの推定：{日付: 数}"""
+def estimate(stats, kind, releases="releases"):
+    """kind（dmg / zip / windows）の日ごとの推定：{日付: 数}。版ごとの数は stats[releases] から読む"""
     acc = {}
-    snaps = sorted((ts(v["at"]), v) for v in (stats.get("daily") or {}).values() if v.get("at"))
-    rels = sorted((ts(r["published"]), r) for r in (stats.get("releases") or []) if r.get("published"))
+    # その数を記録してある日だけ（windows は .dmg・.zip より後から記録している）
+    snaps = sorted((ts(v["at"]), v) for v in (stats.get("daily") or {}).values() if v.get("at") and kind in v)
+    rels = sorted((ts(r["published"]), r) for r in (stats.get(releases) or []) if r.get("published"))
     if not snaps:
         return {}
     t0, s0 = snaps[0]
@@ -132,7 +135,8 @@ def series(stats, today):
     """[(日付, その日の数)]、clone がまだ出ていない日があるか"""
     clones = stats.get("clones") or {}
     dmg, zp = estimate(stats, "dmg"), estimate(stats, "zip")
-    starts = [dt.date.fromisoformat(k) for k in clones] + list(dmg) + list(zp)
+    win = estimate(stats, "windows", "windows_releases")
+    starts = [dt.date.fromisoformat(k) for k in clones] + list(dmg) + list(zp) + list(win)
     if not starts:
         return [], False
     first = max(min(starts), today - dt.timedelta(days=DAYS - 1))
@@ -141,7 +145,7 @@ def series(stats, today):
     d = first
     while d <= today:
         k = d.isoformat()
-        days.append((d, dmg.get(d, 0) + zp.get(d, 0) + int((clones.get(k) or {}).get("uniques", 0))))
+        days.append((d, dmg.get(d, 0) + zp.get(d, 0) + win.get(d, 0) + int((clones.get(k) or {}).get("uniques", 0))))
         if k > last_clone:
             pending = True
         d += dt.timedelta(days=1)

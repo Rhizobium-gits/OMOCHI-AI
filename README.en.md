@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/blob/stats/stats.json"><img src="https://raw.githubusercontent.com/Rhizobium-gits/OMOCHI-AI/stats/downloads-en.svg" width="820" alt="Chart of downloads per day (.dmg, .zip and git clone combined; updated automatically every day)"></a>
+  <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/blob/stats/stats.json"><img src="https://raw.githubusercontent.com/Rhizobium-gits/OMOCHI-AI/stats/downloads-en.svg" width="820" alt="Chart of downloads per day (the Mac app's .dmg, .zip and git clone plus the Windows app, combined; updated automatically every day)"></a>
 </p>
 
 <p align="center">
