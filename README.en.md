@@ -1,5 +1,5 @@
 > [!NOTE]
-> The latest Mac version can be installed from **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** in this repository or from **[auralune.tech](https://auralune.tech/en/products/omochi/)**. The source code is not public (this repository holds the app downloads and documentation).
+> The latest Mac and Windows versions can be installed from **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** in this repository or from **[auralune.tech](https://auralune.tech/en/products/omochi/)**. The source code is not public (this repository holds the app downloads and documentation).
 
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="A round omochi (rice cake) on black that warms up, puffs up with wisps of steam and deflates again, with the OMOCHI AI wordmark">
@@ -22,12 +22,15 @@
 </p>
 
 <p align="center">
-  <b>A macOS app that brings all your AI agents together on your desktop — manage them in one place, and link them up to work as one team.</b><br>
+  <b>An app that brings all your AI agents together on your desktop — manage them in one place, and link them up to work as one team.</b><br>
   <sub>Press ⌘L, type, and watch it think, work and finish.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest/download/OmochiAI.dmg"><img src="docs/media/download.png" width="291" alt="Download (.dmg)"></a>
+  <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest/download/OmochiAI.dmg"><img src="docs/media/download.png" width="291" alt="Download for Mac (.dmg)"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/releases/latest/download/OMOCHI-AI-Setup.cmd"><img src="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/blob/main/docs/media/download-windows.png" width="311" alt="Download for Windows (OMOCHI-AI-Setup.cmd)"></a>
 </p>
 
 <p align="center">
@@ -51,7 +54,7 @@
 > [!NOTE]
 > This is an unofficial app made by an individual. It is not affiliated with Anthropic, OpenAI or Google. Claude and Claude Code belong to Anthropic; ChatGPT and Codex belong to OpenAI; Gemini belongs to Google.
 
-**From jellyfish to omochi**: OMOCHI AI started out as Jellyfish AI, with jellyfish agents drifting on your desktop. Since then it has grown far beyond the original idea — teams that link when you bring agents together and unlink when you pull them apart, work split across AIs, queued and chained prompts — — and the agents now spend their time **sticking together, coming apart, stretching and merging**. A stretchy, tearable, sticky, puffy **mochi** describes that far better than a drifting jellyfish. The old look also resembled Claude Code's mascot, so 1.3 replaced it with an original mochi, and 2.0 renames the app **OMOCHI AI** and turns the properties of mochi into the controls ([Mochi moves](#mochi-moves)). Coming from Jellyfish AI? See [Upgrading from Jellyfish AI](#upgrading-from-jellyfish-ai).
+**From jellyfish to omochi**: OMOCHI AI started out as Jellyfish AI, with jellyfish agents drifting on your desktop. Since then it has grown far beyond the original idea — teams that link when you bring agents together and unlink when you pull them apart, work split across AIs, queued and chained prompts — and the agents now spend their time **sticking together, coming apart, stretching and merging**. A stretchy, tearable, sticky, puffy **mochi** describes that far better than a drifting jellyfish. 1.3 turned it into a mochi, and 2.0 renames the app **OMOCHI AI** and turns the properties of mochi into the controls ([Mochi moves](#mochi-moves)). Coming from Jellyfish AI? See [Upgrading from Jellyfish AI](#upgrading-from-jellyfish-ai). Since 2.0.7, it also runs on Windows.
 
 ## Key features
 
