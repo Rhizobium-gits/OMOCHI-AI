@@ -1,5 +1,5 @@
 > [!NOTE]
-> 最新的 Mac 版可从本仓库的 **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** 或 **[auralune.tech](https://auralune.tech/en/products/omochi/)** 安装。源代码不公开（本仓库只发布应用和说明文档）。
+> 最新的 Mac 版和 Windows 版可从本仓库的 **[Releases](https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest)** 或 **[auralune.tech](https://auralune.tech/en/products/omochi/)** 安装。源代码不公开（本仓库只发布应用和说明文档）。
 
 <p align="center">
   <img src="docs/media/banner.gif" width="100%" alt="黑色背景上，一块圆年糕受热后鼓起、冒出热气又瘪下去，旁边是 OMOCHI AI 标志">
@@ -22,12 +22,15 @@
 </p>
 
 <p align="center">
-  <b>这是一款 macOS 应用：在桌面上集中管理各种 AI 智能体，还能把智能体彼此连接起来，作为一个团队协作。</b><br>
+  <b>这是一款应用：在桌面上集中管理各种 AI 智能体，还能把智能体彼此连接起来，作为一个团队协作。</b><br>
   <sub><i>All your AI agents in one place on your Mac — and linked together to work as one team.<br>按下 ⌘L，输入，然后看着它思考、工作、完成。</i></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest/download/OmochiAI.dmg"><img src="docs/media/download.png" width="291" alt="下载（.dmg）"></a>
+  <a href="https://github.com/Rhizobium-gits/OMOCHI-AI/releases/latest/download/OmochiAI.dmg"><img src="docs/media/download.png" width="291" alt="下载 Mac 版（.dmg）"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/releases/latest/download/OMOCHI-AI-Setup.cmd"><img src="https://github.com/Rhizobium-gits/OMOCHI-AIforWindows/blob/main/docs/media/download-windows.png" width="311" alt="下载 Windows 版（OMOCHI-AI-Setup.cmd）"></a>
 </p>
 
 <p align="center">
@@ -51,7 +54,7 @@
 > [!NOTE]
 > 这是个人开发的非官方应用，与 Anthropic、OpenAI、Google 无关。Claude、Claude Code 归 Anthropic 所有，ChatGPT 和 Codex 归 OpenAI 所有，Gemini 归 Google 所有。
 
-**从水母到年糕**：OMOCHI AI 最初名为 Jellyfish AI，是在桌面上漂浮的水母智能体。之后陆续加入了靠近就连接、拉开就断开的团队，跨 AI 分工，预约与串联……智能体之间 **粘在一起又分开、拉长又合拢** 成了这个应用的核心，会拉长、会揪断、会粘住、会鼓起来的 **年糕** 比漂浮的水母更贴切。之前的形象与 Claude Code 的角色相似，所以 1.3 换成了原创的年糕，2.0 把应用改名为 **OMOCHI AI**，并让年糕的特性直接成为操作（[用年糕的特性来操作](#用年糕的特性来操作)）。从 Jellyfish AI 升级请看 [从 Jellyfish AI 升级](#从-jellyfish-ai-升级)。
+**从水母到年糕**：OMOCHI AI 最初名为 Jellyfish AI，是在桌面上漂浮的水母智能体。之后陆续加入了靠近就连接、拉开就断开的团队，跨 AI 分工，预约与串联……智能体之间 **粘在一起又分开、拉长又合拢** 成了这个应用的核心，会拉长、会揪断、会粘住、会鼓起来的 **年糕** 比漂浮的水母更贴切。1.3 换成了年糕，2.0 把应用改名为 **OMOCHI AI**，并让年糕的特性直接成为操作（[用年糕的特性来操作](#用年糕的特性来操作)）。从 Jellyfish AI 升级请看 [从 Jellyfish AI 升级](#从-jellyfish-ai-升级)。从 2.0.7 起也可以在 Windows 上使用。
 
 ## 主要功能
 
